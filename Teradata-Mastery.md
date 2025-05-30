@@ -217,7 +217,7 @@ By following this repository strategy, you will:
 
 ---
 
-**Repository Naming Convention Source:** [GitHub Repository Taxonomy](https://gist.github.com/your-taxonomy-reference)
+**Repository Naming Convention Source:** [GitHub Repository Taxonomy](https://github.com/pesnik/pesnik/wiki)
 
 **Created for:** Comprehensive Teradata mastery journey  
 **Target Audience:** Data engineers seeking complete Teradata expertise  
